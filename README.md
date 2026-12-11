@@ -12,6 +12,10 @@ npm create astro@latest -- --template basics
 
 ![basics](https://user-images.githubusercontent.com/4677417/186188965-73453154-fdec-4d6b-9c34-cb35c248ae5b.png)
 
+## Preview the current landing page
+
+The layout is assembled by [`src/pages/index.astro`](src/pages/index.astro), not the stock `Card.astro` example. The `Hero` and `Posts` imports control the first content blocks; `WhyWeStarted`, `Authors` and `Brands` represent separate sections. After editing a section, run `npm run build` and `npm run preview` to check the built page as well as the dev view.
+
 ## 🚀 Project Structure
 
 Inside of your Astro project, you'll see the following folders and files:
