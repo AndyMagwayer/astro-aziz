@@ -1,3 +1,9 @@
+## Locate the homepage sections
+
+The route composes Hero, Posts and Categories as separate components. When changing only one section, follow that import from `src/pages/index.astro` rather than editing the entire layout. Build before sharing changes to section order.
+
+**Source to inspect:** [`src/pages/index.astro`](src/pages/index.astro), [`package.json`](package.json).
+
 # Astro Starter Kit: Basics
 
 ```
