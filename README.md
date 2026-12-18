@@ -52,3 +52,13 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Customize the editorial shell
+
+| Change | Start here |
+| --- | --- |
+| Browser-tab title | [Home route](src/pages/index.astro) passes `title` to the layout. |
+| Shared description, favicon, fonts, header or footer | [Layout.astro](src/layouts/Layout.astro) owns the document head and wraps page content with the shared navbar and footer. |
+| Category illustrations and labels | [categories.astro](src/components/home/categories.astro) renders four hard-coded cards. Business, Startup, Economy and Technology are samples, not category filters. |
+
+If the text appears but the Sen font or Font Awesome icons do not, check the stylesheet requests in the browser: both are loaded from external URLs in the layout.
