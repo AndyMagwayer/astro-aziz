@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Testimonial controls are visual placeholders
+
+[The testimonials component](src/components/home/testimonials.astro) contains one static quote and a pair of arrow buttons with icon-only contents. The component does not define a slide collection or click handler. Before presenting it as a working carousel, supply distinct accessible names for the controls and verify that both buttons actually change the visible testimonial.
