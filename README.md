@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Distinguish homepage navigation from real routes
+
+[navbar.astro](src/components/navbar.astro) uses empty `href` values for its navigation labels. The [homepage](src/pages/index.astro) assembles a single editorial page; these labels do not themselves define separate routes. Before expanding navigation, map each label to a real route or a named section and verify its URL and browser-back behavior.
